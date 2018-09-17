@@ -24,7 +24,7 @@ This option is necessary if you are working in 64bit client environments.
 
 To use remote session, the classpath must contain __NCSO.jar__. 
 
-The DIIOP (Domino IIOP) task on the server must be running for remote calls. 
+The Domino IIOP (DIIOP) task on the server must be running for remote calls. 
 
 DIIOP uses a the Internet password of the user for authentication. 
 
