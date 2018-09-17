@@ -9,4 +9,6 @@ IBM Domino database connection can be created in two mode:
 
 The connection specifies the host name or IP addres of the Lotus Domino server (leave host name empty for local) and user credentials that will be used to log in. 
 
+Typically, the port numbers is 63148 for DIIOP
+
 The user's name should be in the format that can be found in the Person document in the __Domino Directory__. 
