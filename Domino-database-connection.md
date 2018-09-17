@@ -1,6 +1,6 @@
 The process to create IBM Domino database connection is very similar to other Database connections. 
 
-The connection specifies the host name or IP address of the Lotus Domino server and user credentials that will be used to log in. 
+The connection specifie the host name or IP address of the Lotus Domino server. 
 
 The database can be specified by its file name (typically a *.nsf file).
 
