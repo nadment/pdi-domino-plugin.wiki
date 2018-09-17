@@ -12,7 +12,7 @@ In order to connect to a Domino Server or a Lotus Notes system, 2 types of sessi
 
 Local session can access local database (leave host name empty) or remote server database. 
 
-A IBM Notes client must be installed locally and the classpath must contain __Notes.jar__.
+A IBM Notes client must be installed locally and the classpath must include __Notes.jar__.
 
 #### Remote session (DIIOP)
 
@@ -22,7 +22,7 @@ Minimizes the footprint on the client, but this is a slows down processing.
   
 This option is necessary if you are working in 64bit client environments. 
 
-To use remote session, the classpath must contain __NCSO.jar__. 
+To use remote session, the classpath must include __NCSO.jar__. 
 
 The Domino IIOP (DIIOP) task on the server must be running for remote calls. 
 
