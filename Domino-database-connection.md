@@ -2,6 +2,8 @@ The process to create IBM Domino database connection is very similar to other Da
 
 The connection specifies the host name or IP address of the Lotus Domino server and user credentials that will be used to log in. 
 
+The database can be specified by its file name (typically a *.nsf file).
+
 The user's name should be in the format that can be found in the Person document in the __Domino Directory__. 
 
 ![Image](https://raw.githubusercontent.com/nadment/pdi-domino-plugin/master/doc/pdi-domino-database-connection.png)
