@@ -12,7 +12,7 @@ In order to connect to a Domino Server or a Lotus Notes system, 2 types of sessi
 
 #### Local session
 
-Local session can access local database (leave host name empty) or remote server database. 
+Local session can access local database (leave host name empty) or database on remote server. 
 
 A IBM Notes client must be installed locally and the classpath must include __Notes.jar__.
 
