@@ -18,7 +18,7 @@ A IBM Notes client must be installed locally and the classpath must include __No
 
 #### Remote session (DIIOP)
 
-Remote session can access remote server database only. 
+Remote session can access database on remote server only. 
 
 Minimizes the footprint on the client, but this is a slows down processing.
   
