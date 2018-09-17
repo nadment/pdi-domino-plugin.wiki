@@ -4,8 +4,6 @@ The process to create IBM Domino database connection is very similar to other Da
 
 IBM Domino database connection can be created in two mode:
 
-* __Local client installed__ for local database (leave host name empty) or remote server database. 
-* __DIIOP__ minimizes the footprint on the client, but this is a slows down processing.  This option is necessary if you are working in 64bit client environments. 
+* __Local client installed__ [Notes.jar] for local database (leave host name empty) or remote server database. 
+* __DIIOP__ [NCSO.jar] for remote server database only. Minimizes the footprint on the client, but this is a slows down processing.  This option is necessary if you are working in 64bit client environments. 
 
-
-Server can be local (leave as “”), or enter the server name
