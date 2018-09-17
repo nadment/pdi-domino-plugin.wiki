@@ -10,15 +10,16 @@ In order to connect to a Domino Server or a Lotus Notes system, 2 types of sessi
 
 #### Local session
 
-A IBM Notes client must be installed locally.
 Local session can access local database (leave host name empty) or remote server database. 
-To use local session, the PDI computer must contain __Notes.jar__ in the classpath. 
+A IBM Notes client must be installed locally and the classpath must contain __Notes.jar__.
 
 #### Remote session (DIIOP)
 
 Remote session can access remote server database only. 
 Minimizes the footprint on the client, but this is a slows down processing.  
 This option is necessary if you are working in 64bit client environments. 
-To use remote session, the PDI computer must contain __NCSO.jar__ in the classpath. 
+To use remote session, the classpath must contain __NCSO.jar__. 
 
-Typically, the default port number is 63148 for Domino IIOP
+DIIOP uses a the Internet password of the user for authentication. 
+
+Typically, the default port number is 63148 for Domino IIOP.
